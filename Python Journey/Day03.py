@@ -5,3 +5,4 @@ if age >= 18 or age >= '18':
 else:
     print('You Have Born')
     
+
